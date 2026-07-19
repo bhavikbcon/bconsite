@@ -1,0 +1,19 @@
+{
+  // Cloudflare Worker that serves the static BCON site.
+  // Docs: https://developers.cloudflare.com/workers/static-assets/
+  "name": "bconsite",
+  "compatibility_date": "2025-07-01",
+
+  // Serve everything in ./bcon-site as static assets (no Worker script needed).
+  "assets": {
+    "directory": "./bcon-site",
+    "not_found_handling": "404-page"
+  }
+
+  // Custom domain is added after the zone exists in Cloudflare — see DEPLOY.md.
+  // Once the zone is active you can uncomment and set your domain:
+  // "routes": [
+  //   { "pattern": "bcon.co.in", "custom_domain": true },
+  //   { "pattern": "www.bcon.co.in", "custom_domain": true }
+  // ]
+}
