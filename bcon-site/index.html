@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BCON — India's First Architect-Led 3D Printing Revolution</title>
+<meta name="description" content="BCON pioneers sustainable, 3D-printed infrastructure for India — faster, smarter, climate-responsive construction. Building the future, layer by layer.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20260612c">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="index.html"><img src="assets/bcon-logo.png" alt="BCON — Building The Future"></a>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="tech.html">Our Tech</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="origin.html">Origin Story</a></li>
+      <li><a href="faqs.html">FAQs</a></li>
+      <li><a class="btn btn--sm" href="contact.html"><span>Engage With Us</span></a></li>
+    </ul>
+  </nav>
+  <button class="nav-toggle" aria-label="Toggle menu">MENU</button>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div>
+      <span class="kicker">Bharatcon Innovation Pvt. Ltd. — Surat, India</span>
+      <h1 class="display-xl">
+        <span class="ln"><span>India's First</span></span>
+        <span class="ln"><span><em>Architect-Led</em></span></span>
+        <span class="ln"><span>3D Printing Revolution</span></span>
+      </h1>
+      <p class="lede">Here speed meets strength, sustainability meets scale, and innovation meets impact. We build resilient, future-ready spaces — layer by layer.</p>
+      <div class="hero-ctas">
+        <a class="btn" href="projects.html"><span>Explore Project Sambhav</span></a>
+        <a class="btn btn--ghost" href="tech.html"><span>Inside Our Tech →</span></a>
+      </div>
+      <div class="hero-meta">
+        <div class="meta-item"><b>3–4 mo</b><span>Build time</span></div>
+        <div class="meta-item"><b>−75%</b><span>Labour required</span></div>
+        <div class="meta-item"><b>−80%</b><span>Material waste</span></div>
+        <div class="meta-item"><b>50+ yrs</b><span>Design life</span></div>
+      </div>
+    </div>
+
+    <!-- real-time 3D printed house (Three.js) -->
+    <div class="print-stage" id="hero3d" aria-hidden="true">
+      <span class="hud hud-tl">VYOM · GANTRY ONLINE</span>
+      <span class="hud hud-br">LAYER <b id="layer-counter">000</b>/180</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Sustainable</span><span>Rapid</span><span>Cost Effective</span><span>Architect-Led</span><span>Climate-Responsive</span><span>Made in India</span>
+    <span>Sustainable</span><span>Rapid</span><span>Cost Effective</span><span>Architect-Led</span><span>Climate-Responsive</span><span>Made in India</span>
+  </div>
+</div>
+
+<!-- ============ VISION / MISSION ============ -->
+<section>
+  <div class="container split">
+    <div class="reveal">
+      <span class="kicker">Our Vision</span>
+      <h2 class="display-lg" style="margin:20px 0 24px">Building the future of how India builds</h2>
+      <p class="lede">BCON is committed to pioneering sustainable, 3D-printed infrastructure that is accessible to all, supporting India's long-term development goals. Aligned with the UN's 2030 Sustainable Development Goals and India's 2047 vision, we strive to serve the world's largest Indian community by integrating cutting-edge technology with climate-responsive and culturally rooted design.</p>
+    </div>
+    <div class="reveal" data-delay="2">
+      <span class="kicker">Our Mission</span>
+      <p class="lede" style="margin-top:20px">To build resilient, efficient, and future-ready spaces that redefine the future of construction — making high-quality, climate-responsive housing accessible to all by uniting architectural expertise with 3D printing, automation, and performance-driven design.</p>
+      <div style="display:flex; gap:14px; margin-top:34px; flex-wrap:wrap">
+        <span class="mono-tag" style="border:1px solid var(--line-strong); padding:8px 14px">UN SDG 11 · 2030</span>
+        <span class="mono-tag" style="border:1px solid var(--line-strong); padding:8px 14px">India Vision 2047</span>
+        <span class="mono-tag" style="border:1px solid var(--line-strong); padding:8px 14px">Startup India</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="layer-divider" data-label="SEC.01 — THE CHALLENGE"></div>
+
+<!-- ============ CHALLENGE ============ -->
+<section class="layers">
+  <div class="container split">
+    <div class="reveal">
+      <span class="kicker">The Challenge</span>
+      <div style="margin-top:30px">
+        <span class="stat-giant"><span data-count="17">0</span><span class="unit">%</span></span>
+      </div>
+      <p class="lede" style="margin-top:18px">of India's greenhouse gas emissions come from conventional construction — an industry still slowed by waste, delays, and outdated systems.</p>
+    </div>
+    <div class="card-grid reveal" data-delay="2" style="grid-template-columns:1fr">
+      <div class="card" style="display:flex; gap:24px; align-items:center">
+        <img class="card-icon" src="assets/icon-waste.png" alt="" style="margin:0">
+        <div><h3 style="margin:0 0 6px">Excessive Waste</h3><p>Conventional methods discard vast amounts of material on every site.</p></div>
+      </div>
+      <div class="card" style="display:flex; gap:24px; align-items:center">
+        <img class="card-icon" src="assets/icon-labour.png" alt="" style="margin:0">
+        <div><h3 style="margin:0 0 6px">Labour Intensive</h3><p>Heavy workforce demands meet a shrinking pool of skilled workers.</p></div>
+      </div>
+      <div class="card" style="display:flex; gap:24px; align-items:center">
+        <img class="card-icon" src="assets/icon-delays.png" alt="" style="margin:0">
+        <div><h3 style="margin:0 0 6px">Project Delays</h3><p>Inefficient processes stretch timelines from months into years.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="layer-divider" data-label="SEC.02 — THE SOLUTION"></div>
+
+<!-- ============ SOLUTION ============ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">The Solution</span>
+      <h2 class="display-lg">BCON's 3D printing tech — <span class="ember">sustainable, rapid, cost-effective</span></h2>
+    </div>
+    <div class="card-grid">
+      <div class="card reveal">
+        <img class="card-icon" src="assets/icon-reduce-waste.png" alt="">
+        <span class="idx">S.01</span>
+        <h3>Reduce Waste</h3>
+        <p>Printing deposits only the material required — cutting construction waste by up to 80% compared to traditional methods.</p>
+      </div>
+      <div class="card reveal" data-delay="1">
+        <img class="card-icon" src="assets/icon-automated.png" alt="">
+        <span class="idx">S.02</span>
+        <h3>Automated Process</h3>
+        <p>Robotic precision guided by intelligent software keeps every layer accurate, consistent, and quality-controlled in real time.</p>
+      </div>
+      <div class="card reveal" data-delay="2">
+        <img class="card-icon" src="assets/icon-quick.png" alt="">
+        <span class="idx">S.03</span>
+        <h3>Quick Execution</h3>
+        <p>Walls rise in days, not months — homes are completed in weeks with foundations included.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARISON ============ -->
+<section class="blueprint">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">Head to Head</span>
+      <h2 class="display-lg">Traditional vs 3D-Printed</h2>
+      <p class="lede">Measured across the six metrics that matter most in construction.</p>
+    </div>
+    <div class="compare">
+      <div class="compare-row">
+        <div class="label"><b>Build Time</b><span class="mono-tag">lower is better</span></div>
+        <div class="bars">
+          <div class="bar bar--trad"><span class="who">Traditional</span><div class="track"><div class="fill" style="--w:100%"></div></div><span class="val">6–12 months</span></div>
+          <div class="bar bar--bcon"><span class="who">BCON 3D</span><div class="track"><div class="fill" style="--w:38%"></div></div><span class="val">3–4 months incl. foundation</span></div>
+        </div>
+      </div>
+      <div class="compare-row">
+        <div class="label"><b>Labour Required</b><span class="mono-tag">lower is better</span></div>
+        <div class="bars">
+          <div class="bar bar--trad"><span class="who">Traditional</span><div class="track"><div class="fill" style="--w:100%"></div></div><span class="val">High workforce</span></div>
+          <div class="bar bar--bcon"><span class="who">BCON 3D</span><div class="track"><div class="fill" style="--w:25%"></div></div><span class="val">75% less</span></div>
+        </div>
+      </div>
+      <div class="compare-row">
+        <div class="label"><b>Material Waste</b><span class="mono-tag">lower is better</span></div>
+        <div class="bars">
+          <div class="bar bar--trad"><span class="who">Traditional</span><div class="track"><div class="fill" style="--w:100%"></div></div><span class="val">High</span></div>
+          <div class="bar bar--bcon"><span class="who">BCON 3D</span><div class="track"><div class="fill" style="--w:20%"></div></div><span class="val">Up to 80% less</span></div>
+        </div>
+      </div>
+      <div class="compare-row">
+        <div class="label"><b>Durability</b><span class="mono-tag">higher is better</span></div>
+        <div class="bars">
+          <div class="bar bar--trad"><span class="who">Traditional</span><div class="track"><div class="fill" style="--w:62%"></div></div><span class="val">Standard</span></div>
+          <div class="bar bar--bcon"><span class="who">BCON 3D</span><div class="track"><div class="fill" style="--w:95%"></div></div><span class="val">High — 50+ year design life</span></div>
+        </div>
+      </div>
+      <div class="compare-row">
+        <div class="label"><b>Customization</b><span class="mono-tag">higher is better</span></div>
+        <div class="bars">
+          <div class="bar bar--trad"><span class="who">Traditional</span><div class="track"><div class="fill" style="--w:35%"></div></div><span class="val">Limited</span></div>
+          <div class="bar bar--bcon"><span class="who">BCON 3D</span><div class="track"><div class="fill" style="--w:100%"></div></div><span class="val">Unlimited — curves at no premium</span></div>
+        </div>
+      </div>
+      <div class="compare-row">
+        <div class="label"><b>Cost</b><span class="mono-tag">today vs tomorrow</span></div>
+        <div class="bars">
+          <div class="bar bar--trad"><span class="who">Traditional</span><div class="track"><div class="fill" style="--w:88%"></div></div><span class="val">Expensive</span></div>
+          <div class="bar bar--bcon"><span class="who">BCON 3D</span><div class="track"><div class="fill" style="--w:84%"></div></div><span class="val">Comparable now — falling as we scale</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH TEASER ============ -->
+<section>
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">The Ecosystem</span>
+      <h2 class="display-lg">Four elements. One system.</h2>
+      <p class="lede">Our 3D printing system is powered by four essential components — named for the elements they embody — working as a single, intelligent construction ecosystem.</p>
+    </div>
+    <div class="element-grid">
+      <a class="element-card reveal" href="tech.html#jwala">
+        <span class="deva">ज्वाला</span>
+        <span class="idx">01 / FIRE</span>
+        <h3>JWALA</h3>
+        <span class="role">The Digital Brain</span>
+        <p>An intelligent software system that powers automation and precision — translating BIM &amp; CAD into perfect print instructions.</p>
+        <span class="more">Explore →</span>
+      </a>
+      <a class="element-card reveal" data-delay="1" href="tech.html#vayu">
+        <span class="deva">वायु</span>
+        <span class="idx">02 / AIR</span>
+        <h3>VAYU</h3>
+        <span class="role">The Material Flow</span>
+        <p>A transport and pumping system that ensures seamless, uninterrupted material flow from storage to nozzle.</p>
+        <span class="more">Explore →</span>
+      </a>
+      <a class="element-card reveal" data-delay="2" href="tech.html#bhumi">
+        <span class="deva">भूमि</span>
+        <span class="idx">03 / EARTH</span>
+        <h3>BHUMI</h3>
+        <span class="role">The Material</span>
+        <p>A specialized low-carbon concrete mixture — durable, quick-setting, and tuned to local climates and materials.</p>
+        <span class="more">Explore →</span>
+      </a>
+      <a class="element-card reveal" data-delay="3" href="tech.html#vyom">
+        <span class="deva">व्योम</span>
+        <span class="idx">04 / SKY</span>
+        <h3>VYOM</h3>
+        <span class="role">The Printer</span>
+        <p>A high-precision mobile 3D printer built for rapid deployment — printing intricate geometry without formwork.</p>
+        <span class="more">Explore →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="layer-divider" data-label="SEC.04 — FOUNDER'S VISION"></div>
+
+<!-- ============ FOUNDER ============ -->
+<section class="founder layers">
+  <div class="container split">
+    <figure class="reveal" style="max-width:380px">
+      <img class="founder-photo" src="assets/team-bhavik.jpg" alt="Ar. Bhavik Patel, Founding Partner of BCON">
+      <figcaption style="margin-top:16px">
+        <b style="font-family:var(--font-display); font-size:0.95rem; letter-spacing:0.06em">AR. BHAVIK PATEL</b><br>
+        <span class="mono-tag">Founding Partner — BCON</span>
+      </figcaption>
+    </figure>
+    <figure class="reveal" data-delay="2">
+      <span class="kicker">Founder's Vision</span>
+      <blockquote style="margin-top:26px">"We are not just building structures — we are <em>rethinking how homes should be created.</em>"</blockquote>
+      <p class="muted" style="margin-top:24px; max-width:54ch">Construction is at a turning point, and I founded BCON to be at the forefront of this transformation — integrating 3D printing, automation, and performance-driven design to set a new standard for construction and architecture. This is just the beginning of a journey to make high-quality, climate-responsive housing accessible to all.</p>
+      <a class="btn btn--ghost" href="origin.html" style="margin-top:30px"><span>Read Our Origin Story →</span></a>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta-band">
+  <span class="kicker" style="justify-content:center">Your Dream Home Awaits</span>
+  <h2 class="display-lg reveal">Let's print the future together</h2>
+  <p class="lede reveal" data-delay="1">Whether you're exploring our homes or envisioning something custom, we're here to bring your dream to life.</p>
+  <a class="btn reveal" data-delay="2" href="contact.html"><span>Get Your Free Quote</span></a>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <a class="logo" href="index.html"><img src="assets/bcon-logo.png" alt="BCON"></a>
+      <p class="muted" style="font-size:0.9rem; max-width:32ch">Building The Future — India's first architect-led 3D printing construction company.</p>
+      <div class="footer-badges">
+        <img src="assets/make-in-india.png" alt="Make in India">
+        <img src="assets/startup-india.png" alt="Startup India">
+        <img src="assets/flag-india.svg" alt="Flag of India" style="background:none; padding:0; height:24px">
+      </div>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="tech.html">Our Tech</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="origin.html">The Origin Story</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Connect</h4>
+      <ul>
+        <li><a href="faqs.html">FAQs</a></li>
+        <li><a href="contact.html">Engage With Us</a></li>
+        <li><a href="contact.html#form">Get a Quote</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Headquarters</h4>
+      <address>
+        5th Floor, Shagun Square,<br>
+        Ajramar Chowk, Surat,<br>
+        Gujarat, IN-395009<br><br>
+        <a href="mailto:info@bcon.co.in">info@bcon.co.in</a><br>
+        <a href="tel:+919723089900">+91 97230 89900</a>
+      </address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 BCON · Bharatcon Innovation Pvt. Ltd. · All Rights Reserved</span>
+    <span>Designed for India 2047 · Printed layer by layer</span>
+  </div>
+</footer>
+
+<script src="js/main.js?v=20260612c"></script>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
+</script>
+<script type="module" src="js/hero3d.js?v=20260612c"></script>
+</body>
+</html>
