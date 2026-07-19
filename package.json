@@ -1,0 +1,15 @@
+{
+  "name": "bconsite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BCON marketing site — deployed as static assets on Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "login": "wrangler login",
+    "whoami": "wrangler whoami"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
