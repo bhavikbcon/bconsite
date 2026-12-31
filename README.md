@@ -4,11 +4,20 @@ Marketing site for BCON (Bharatcon Innovation Pvt. Ltd.), India's first architec
 
 ## Structure
 
-- `bcon-site/` — the static site (7 pages: Home, About, Our Tech, Projects, Origin Story, FAQs, Contact)
-  - `css/style.css` — "Drafting Studio" design system (plaster light theme, Fraunces/Hanken Grotesk/Spline Sans Mono, terracotta accent)
-  - `js/hero3d.js` — Three.js hero: a house 3D-printed layer by layer in real time
-  - `js/main.js` — shared interactions (nav, reveals, counters, FAQ accordions, tech-page flow line)
+- `bcon-site/` — the static site Cloudflare serves (7 pages). Generated: do not edit the `.html` files or `css/style.css` here
+- `src/pages/` — page content
+- `src/layout.js` — shared header and footer
+- `src/style.css`, `tailwind.config.js` — "Minimalist Monochrome" brand styles
 - `CONTENT.md` — full content inventory extracted from the original bcon.co.in, including fixes for its broken/placeholder pieces
+
+## Edit the site
+
+Change files in `src/`, then:
+
+```sh
+npm install   # first time only
+npm run build
+```
 
 ## Run locally
 
@@ -22,5 +31,4 @@ Then open http://localhost:4173
 
 ## Notes
 
-- Social links are placeholders pending real handles.
-- The contact form is front-end only; wire it to a backend (e.g. Formspree) to deliver messages.
+- The contact form opens the visitor's email app addressed to info@bcon.co.in. Wire it to a backend to deliver messages directly.
