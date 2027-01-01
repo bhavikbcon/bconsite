@@ -1,266 +1,268 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FAQs — BCON</title>
-<meta name="description" content="Everything you want to know about 3D-printed homes in India — strength, cost, customization, sustainability, and how to get a BCON home.">
-<link rel="icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20260612c">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQs — 3D-Printed Homes in India | BCON</title>
+  <meta name="description" content="Answers on the strength, safety, cost, approvals and customization of 3D-printed homes in India, from BCON.">
+  <meta property="og:title" content="FAQs — 3D-Printed Homes in India | BCON">
+  <meta property="og:description" content="Answers on the strength, safety, cost, approvals and customization of 3D-printed homes in India, from BCON.">
+  <meta property="og:image" content="https://bcon.co.in/assets/img/hero-printed-layers.jpg">
+  <link rel="canonical" href="https://bcon.co.in/faqs">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg-paper text-ink font-body antialiased selection:bg-ink selection:text-paper">
+  <a href="#top" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-paper focus:p-4">Skip to content</a>
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 bg-paper border-b border-hairline">
+      <div class="wrap h-20 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-3" aria-label="BCON home">
+          <svg width="108" height="26" viewBox="50 22 152 36" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M54.5 27.5 V51.5 M54.5 27.5 H63.5 A6 6 0 0 1 63.5 39.5 H54.5 M54.5 39.5 H64.5 A6 6 0 0 1 64.5 51.5 H54.5"/><path d="M110 31 A12 12 0 1 0 110 48"/><circle cx="141.5" cy="39.5" r="12.5"/><path d="M173 51.5 V27.5 L194 51.5 V27.5"/></svg>
+          <span class="hidden sm:inline lg:hidden xl:inline eyebrow">Building The Future</span>
+          <span class="hidden min-[380px]:inline sm:hidden eyebrow" aria-hidden="true">2047</span>
+        </a>
+        <nav aria-label="Primary" class="nav hidden lg:flex items-center gap-7 xl:gap-8 eyebrow">
+          <a href="about.html" class="hover:text-ink transition-colors">About</a>
+          <a href="tech.html" class="hover:text-ink transition-colors">Technology</a>
+          <a href="projects.html" class="hover:text-ink transition-colors">Projects</a>
+          <a href="origin.html" class="hover:text-ink transition-colors">Origin</a>
+          <a href="faqs.html" aria-current="page" class="hover:text-ink transition-colors">FAQs</a>
+          <a href="contact.html" class="hover:text-ink transition-colors">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <a href="contact.html#form" class="btn px-4 sm:px-5 lg:py-2.5">Engage</a>
+          <button type="button" id="menu-toggle" aria-label="Menu" aria-controls="mobile-nav" aria-expanded="false" class="lg:hidden w-11 h-11 border border-hairline flex items-center justify-center text-ink">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile" hidden class="nav lg:hidden bg-paper border-t border-hairline px-5 py-2 flex flex-col divide-y divide-hairline font-mono text-xs uppercase tracking-widest text-ink">
+          <a href="about.html" class="py-3.5 block">About</a>
+          <a href="tech.html" class="py-3.5 block">Technology</a>
+          <a href="projects.html" class="py-3.5 block">Projects</a>
+          <a href="origin.html" class="py-3.5 block">Origin</a>
+          <a href="faqs.html" aria-current="page" class="py-3.5 block">FAQs</a>
+          <a href="contact.html" class="py-3.5 block">Contact</a>
+      </nav>
+    </header>
 
-<header class="site-header">
-  <a class="logo" href="index.html"><img src="assets/bcon-logo.png" alt="BCON — Building The Future"></a>
-  <nav>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="tech.html">Our Tech</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="origin.html">Origin Story</a></li>
-      <li><a href="faqs.html">FAQs</a></li>
-      <li><a class="btn btn--sm" href="contact.html"><span>Engage With Us</span></a></li>
-    </ul>
-  </nav>
-  <button class="nav-toggle" aria-label="Toggle menu">MENU</button>
-</header>
+    <main id="top" class="flex-1">
 
-<section class="page-hero layers">
-  <div class="container">
-    <span class="crumb"><a href="index.html">Home</a> / FAQs</span>
-    <span class="kicker">Frequently Asked Questions</span>
-    <h1 class="display-xl" style="margin-top:20px">Everything you want to know about printed homes</h1>
-    <p class="lede">From strength and safety to cost, customization, and how to get one of your own.</p>
+      <section class="bg-paper py-12 md:py-28 border-b border-hairline">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <span class="eyebrow">Frequently asked questions</span>
+            <h1 class="font-display font-bold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-none text-balance">Everything you want to know about printed homes</h1>
+          </div>
+          <p class="lg:col-span-4 copy">From strength and safety to cost, customization, and how to get one of your own.</p>
+        </div>
+      </section>
+      <section class="bg-paper-alt band">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <nav aria-label="FAQ topics" class="lg:col-span-4 lg:sticky lg:top-28 border-t border-hairline divide-y divide-hairline font-mono text-xs uppercase tracking-widest">
+            <a href="#basics" class="block py-3.5 text-ink-muted hover:text-ink transition-colors">01 // The Basics</a>
+            <a href="#strength" class="block py-3.5 text-ink-muted hover:text-ink transition-colors">02 // Strength &amp; Safety</a>
+            <a href="#cost" class="block py-3.5 text-ink-muted hover:text-ink transition-colors">03 // Cost &amp; Finance</a>
+            <a href="#custom" class="block py-3.5 text-ink-muted hover:text-ink transition-colors">04 // Customization</a>
+            <a href="#sustainability" class="block py-3.5 text-ink-muted hover:text-ink transition-colors">05 // Sustainability</a>
+            <a href="#start" class="block py-3.5 text-ink-muted hover:text-ink transition-colors">06 // Getting Started</a>
+          </nav>
+          <div class="lg:col-span-8 flex flex-col gap-12 md:gap-16">
+            <div id="basics" class="scroll-mt-28 flex flex-col gap-5">
+              <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">The Basics</h2>
+              <div class="border-y border-hairline divide-y divide-hairline">
+                <details class="faq" open>
+                  <summary>What is a 3D-printed house?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">A 3D-printed house is built using large robotic printers that layer low-carbon concrete to form the structure. Unlike traditional homes, this process is faster and generates up to 80% less material waste.</div>
+                </details>
+                <details class="faq">
+                  <summary>How does 3D printing work in construction?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">A robotic arm-controlled printer moves across the site, depositing concrete in layers to create walls. The structure is built without the need for bricks or manual bricklaying. After printing, doors, windows, electrical wiring, plumbing, and finishing touches are added manually.</div>
+                </details>
+                <details class="faq">
+                  <summary>Is this technology new?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Globally, 3D printing in construction has been around for a few years. In India, BCON is among the pioneers bringing this innovation to the housing sector.</div>
+                </details>
+                <details class="faq">
+                  <summary>Why should India adopt 3D-printed homes?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">India faces rising construction costs, housing shortages, and environmental challenges. 3D-printed homes offer a faster and more sustainable alternative to conventional construction.</div>
+                </details>
+              </div>
+            </div>
+            <div id="strength" class="scroll-mt-28 flex flex-col gap-5">
+              <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Strength &amp; Safety</h2>
+              <div class="border-y border-hairline divide-y divide-hairline">
+                <details class="faq">
+                  <summary>Are 3D-printed homes strong and durable?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Yes. 3D-printed homes are built using high-performance concrete, making them as strong as, if not stronger than, traditional brick-and-mortar homes.</div>
+                </details>
+                <details class="faq">
+                  <summary>Can a 3D-printed house withstand earthquakes and floods?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">BCON's homes are designed for:<ul class="list-disc pl-5 mt-2 flex flex-col gap-1"><li><strong>Earthquake resistance:</strong> hybrid structures absorb shocks effectively.</li><li><strong>Flood resistance:</strong> the concrete mix is waterproof, preventing seepage and making homes suitable for Indian climates.</li></ul></div>
+                </details>
+                <details class="faq">
+                  <summary>Are these homes fireproof?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Concrete-based homes are naturally fire-resistant, making them safer than traditional wooden or prefabricated structures.</div>
+                </details>
+                <details class="faq">
+                  <summary>How long do these homes last?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">A 3D-printed home can last over 50 years, comparable to or longer than traditional brick houses.</div>
+                </details>
+              </div>
+            </div>
+            <div id="cost" class="scroll-mt-28 flex flex-col gap-5">
+              <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Cost &amp; Finance</h2>
+              <div class="border-y border-hairline divide-y divide-hairline">
+                <details class="faq">
+                  <summary>Are 3D-printed homes cheaper than regular homes?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Currently, costs are comparable or slightly higher than traditional construction, but as the technology scales, prices are expected to drop.</div>
+                </details>
+                <details class="faq">
+                  <summary>What is the price of a 3D-printed house in India?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Two Indian benchmarks so far:<ul class="list-disc pl-5 mt-2 flex flex-col gap-1"><li><strong>Tvasta's 600 sq ft house (2021):</strong> built at the IIT Madras campus in 21 days, costing ₹5.5 lakh (~20% cheaper than standard 2BHK construction).</li><li><strong>L&amp;T's 3D-printed post office (2023):</strong> a 1,021 sq ft structure completed in 43 days at a cost of ₹23 lakh.</li></ul></div>
+                </details>
+                <details class="faq">
+                  <summary>Will banks provide loans for 3D-printed houses?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">As 3D-printed housing gains wider acceptance, financial institutions are expected to introduce loan options.</div>
+                </details>
+                <details class="faq">
+                  <summary>Are government subsidies available for 3D-printed homes?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Currently, there are no exclusive subsidies, but the government is exploring 3D printing for affordable housing:<ul class="list-disc pl-5 mt-2 flex flex-col gap-1"><li><strong>Pilot projects (2021):</strong> the Ministry of Housing &amp; Urban Affairs partnered with Tvasta to 3D print 100 houses as a test project.</li><li><strong>Startup support:</strong> Tvasta was incubated under a government program promoting innovative construction technologies.</li></ul><p class="mt-2">As the technology matures, structured financial support may become available.</p></div>
+                </details>
+              </div>
+            </div>
+            <div id="custom" class="scroll-mt-28 flex flex-col gap-5">
+              <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Customization</h2>
+              <div class="border-y border-hairline divide-y divide-hairline">
+                <details class="faq">
+                  <summary>Can I customize my 3D-printed home?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Yes. Layouts, interiors, finishes, and even smart-home features can be tailored to your needs.</div>
+                </details>
+                <details class="faq">
+                  <summary>Can BCON build multi-story houses?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Currently, we specialize in single-story homes but are developing multi-story 3D printing technology.</div>
+                </details>
+                <details class="faq">
+                  <summary>What kind of interiors and finishes are available?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">You can choose tiles, paints, fixtures, and smart-home options, just like a traditional home.</div>
+                </details>
+                <details class="faq">
+                  <summary>Can solar panels and green technology be added?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Yes. Our homes support solar panels, rainwater harvesting, and energy-efficient systems.</div>
+                </details>
+              </div>
+            </div>
+            <div id="sustainability" class="scroll-mt-28 flex flex-col gap-5">
+              <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Sustainability</h2>
+              <div class="border-y border-hairline divide-y divide-hairline">
+                <details class="faq">
+                  <summary>What materials are used for 3D-printed houses?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">We use a custom concrete mix that is durable, sustainable, and optimized for 3D printing.</div>
+                </details>
+                <details class="faq">
+                  <summary>How does 3D printing reduce construction waste?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">By using only the required materials, 3D printing reduces construction waste by up to 80% compared to traditional methods.</div>
+                </details>
+                <details class="faq">
+                  <summary>Does 3D-printed construction reduce pollution?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Yes. With no dust, minimal waste, and fewer material transport needs, the carbon footprint is significantly lower than conventional building methods.</div>
+                </details>
+              </div>
+            </div>
+            <div id="start" class="scroll-mt-28 flex flex-col gap-5">
+              <h2 class="font-display font-bold text-2xl md:text-3xl tracking-tight">Getting Started</h2>
+              <div class="border-y border-hairline divide-y divide-hairline">
+                <details class="faq">
+                  <summary>What is the process of getting a BCON home?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base"><ol class="list-decimal pl-5 flex flex-col gap-1"><li>Contact BCON via our website.</li><li>Check location feasibility for 3D-printed construction.</li><li>Discuss customization and finalize a design.</li><li>Start construction. Typical build time is 3–4 months, including the foundation.</li></ol></div>
+                </details>
+                <details class="faq">
+                  <summary>Can BCON build homes in rural areas?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Yes. Our mobile printing technology allows us to construct homes in villages, remote locations, and urban cities alike.</div>
+                </details>
+                <details class="faq">
+                  <summary>Do 3D-printed houses require special government approvals?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Currently, approvals are granted on a case-by-case basis due to the newness of 3D printing in India. Successful pilot projects, such as L&amp;T's 3D-printed post office in Bengaluru, indicate growing government support. As the regulatory framework evolves, approvals for 3D-printed homes are expected to become more streamlined.</div>
+                </details>
+                <details class="faq">
+                  <summary>Will 3D printing replace traditional construction?</summary>
+                  <div class="pb-5 pr-10 copy-sm md:text-base">Not completely, but it will be a game-changer for fast, affordable, and sustainable housing, helping India achieve its 2047 Sustainable Infrastructure Goals.</div>
+                </details>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-paper py-12 md:py-28">
+        <div class="wrap flex flex-col gap-8 md:gap-12">
+          <div class="flex flex-col gap-3">
+            <span class="eyebrow">At a glance</span>
+            <h2 class="h2">Traditional vs 3D-printed</h2>
+          </div>
+          <table class="w-full text-left border-t border-ink table-fixed">
+            <thead class="font-mono text-xs uppercase tracking-wider text-ink-muted">
+              <tr class="border-b border-hairline"><th scope="col" class="py-4 pr-3 font-normal">Feature</th><th scope="col" class="py-4 pr-3 font-normal">Traditional</th><th scope="col" class="py-4 font-normal text-ink">BCON 3D</th></tr>
+            </thead>
+            <tbody class="font-body text-sm md:text-base">
+              <tr class="border-b border-hairline align-top"><th scope="row" class="py-4 pr-3 font-display font-semibold break-words">Build time</th><td class="py-4 pr-3 text-ink-muted">6–12 months</td><td class="py-4">3–4 months, incl. foundation</td></tr>
+              <tr class="border-b border-hairline align-top"><th scope="row" class="py-4 pr-3 font-display font-semibold break-words">Cost</th><td class="py-4 pr-3 text-ink-muted">Standard</td><td class="py-4">Comparable or slightly higher</td></tr>
+              <tr class="border-b border-hairline align-top"><th scope="row" class="py-4 pr-3 font-display font-semibold break-words">Labour</th><td class="py-4 pr-3 text-ink-muted">High workforce</td><td class="py-4">75% less</td></tr>
+              <tr class="border-b border-hairline align-top"><th scope="row" class="py-4 pr-3 font-display font-semibold break-words">Material waste</th><td class="py-4 pr-3 text-ink-muted">High</td><td class="py-4">Up to 80% less</td></tr>
+              <tr class="border-b border-hairline align-top"><th scope="row" class="py-4 pr-3 font-display font-semibold break-words">Durability</th><td class="py-4 pr-3 text-ink-muted">Standard</td><td class="py-4">50+ year design life</td></tr>
+              <tr class="border-b border-hairline align-top"><th scope="row" class="py-4 pr-3 font-display font-semibold break-words">Customization</th><td class="py-4 pr-3 text-ink-muted">Limited</td><td class="py-4">Unlimited</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-ink text-paper py-12 md:py-28">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-4">
+            <span class="font-mono text-xs uppercase tracking-widest text-paper/70">Still curious?</span>
+            <h2 class="h2">Ask us anything</h2>
+            <p class="font-body text-base text-paper/80 leading-relaxed max-w-2xl text-pretty">Our team is happy to walk you through feasibility, design, and costs for your site.</p>
+          </div>
+          <div class="lg:col-span-4 lg:text-right"><a href="contact.html#form" class="btn-invert">Get in touch</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-paper border-t border-hairline">
+      <div class="wrap py-12 grid grid-cols-2 lg:grid-cols-12 gap-10">
+        <div class="col-span-2 lg:col-span-5 flex flex-col gap-4">
+          <svg width="108" height="26" viewBox="50 22 152 36" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M54.5 27.5 V51.5 M54.5 27.5 H63.5 A6 6 0 0 1 63.5 39.5 H54.5 M54.5 39.5 H64.5 A6 6 0 0 1 64.5 51.5 H54.5"/><path d="M110 31 A12 12 0 1 0 110 48"/><circle cx="141.5" cy="39.5" r="12.5"/><path d="M173 51.5 V27.5 L194 51.5 V27.5"/></svg>
+          <p class="copy-sm max-w-xs">India's first architect-led 3D printing construction company.</p>
+          <p class="eyebrow">Startup India · Made in India</p>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <h2 class="eyebrow">Explore</h2>
+          <a class="copy-sm hover:text-ink" href="about.html">About</a>
+          <a class="copy-sm hover:text-ink" href="tech.html">Technology</a>
+          <a class="copy-sm hover:text-ink" href="projects.html">Projects</a>
+          <a class="copy-sm hover:text-ink" href="origin.html">Origin Story</a>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <h2 class="eyebrow">Connect</h2>
+          <a class="copy-sm hover:text-ink" href="faqs.html">FAQs</a>
+          <a class="copy-sm hover:text-ink" href="contact.html">Engage With Us</a>
+          <a class="copy-sm hover:text-ink" href="contact.html#form">Get a Quote</a>
+        </div>
+        <address class="col-span-2 lg:col-span-3 not-italic flex flex-col gap-3">
+          <h2 class="eyebrow">Headquarters</h2>
+          <p class="copy-sm">5th Floor, Shagun Square,<br>Ajramar Chowk, Surat,<br>Gujarat, IN-395009</p>
+          <p class="copy-sm"><a class="hover:text-ink" href="mailto:info@bcon.co.in">info@bcon.co.in</a><br><a class="hover:text-ink" href="tel:+919723089900">+91 97230 89900</a></p>
+        </address>
+      </div>
+      <div class="border-t border-hairline">
+        <div class="wrap py-6 flex flex-col sm:flex-row justify-between gap-2 font-mono text-xs text-ink-muted uppercase">
+          <span>© 2027 Bharatcon Innovation Pvt. Ltd. All rights reserved.</span>
+          <span class="text-ink font-medium">Building The Future</span>
+        </div>
+      </div>
+    </footer>
   </div>
-</section>
-
-<section style="padding-top:0">
-  <div class="container" style="max-width:880px">
-
-    <div class="faq-group">
-      <span class="kicker reveal">01 — The Basics</span>
-      <div style="height:26px"></div>
-      <div class="faq-item">
-        <button class="faq-q">What is a 3D-printed house?</button>
-        <div class="faq-a"><div class="faq-a-inner">A 3D-printed house is built using large robotic printers that layer low-carbon concrete to form the structure. Unlike traditional homes, this process is faster, more cost-effective, and generates minimal waste.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">How does 3D printing work in construction?</button>
-        <div class="faq-a"><div class="faq-a-inner">A robotic arm-controlled printer moves across the site, depositing concrete in layers to create walls. The structure is built without the need for bricks or manual bricklaying. After printing, doors, windows, electrical wiring, plumbing, and finishing touches are added manually.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Is this technology new?</button>
-        <div class="faq-a"><div class="faq-a-inner">Globally, 3D printing in construction has been around for a few years. In India, BCON is among the pioneers bringing this innovation to the housing sector.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Why should India adopt 3D-printed homes?</button>
-        <div class="faq-a"><div class="faq-a-inner">India faces rising construction costs, housing shortages, and environmental challenges. 3D-printed homes offer a faster, cost-effective, and sustainable alternative to conventional construction.</div></div>
-      </div>
-    </div>
-
-    <div class="faq-group">
-      <span class="kicker reveal">02 — Strength &amp; Safety</span>
-      <div style="height:26px"></div>
-      <div class="faq-item">
-        <button class="faq-q">Are 3D-printed homes strong and durable?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes! 3D-printed homes are built using high-performance concrete, making them as strong — if not stronger — than traditional brick-and-mortar homes.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Can a 3D-printed house withstand earthquakes and floods?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes! BCON's homes are designed for:
-          <ul>
-            <li><strong>Earthquake resistance</strong> — hybrid structures absorb shocks effectively.</li>
-            <li><strong>Flood resistance</strong> — the concrete mix is waterproof, preventing seepage and making homes suitable for Indian climates.</li>
-          </ul>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Are these homes fireproof?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes. Concrete-based homes are naturally fire-resistant, making them safer than traditional wooden or prefabricated structures.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">How long do these homes last?</button>
-        <div class="faq-a"><div class="faq-a-inner">A 3D-printed home can last over 50 years, comparable to or longer than traditional brick houses.</div></div>
-      </div>
-    </div>
-
-    <div class="faq-group">
-      <span class="kicker reveal">03 — Cost &amp; Finance</span>
-      <div style="height:26px"></div>
-      <div class="faq-item">
-        <button class="faq-q">Are 3D-printed homes cheaper than regular homes?</button>
-        <div class="faq-a"><div class="faq-a-inner">Currently, costs are comparable or slightly higher than traditional construction, but as the technology scales, prices are expected to drop.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">What is the price of a 3D-printed house in India?</button>
-        <div class="faq-a"><div class="faq-a-inner">Two Indian benchmarks so far:
-          <ul>
-            <li><strong>Tvasta's 600 sq ft house (2021)</strong> — built at the IIT Madras campus in 21 days, costing ₹5.5 lakh (~20% cheaper than standard 2BHK construction).</li>
-            <li><strong>L&amp;T's 3D-printed post office (2023)</strong> — a 1,021 sq ft structure completed in 43 days at a cost of ₹23 lakh.</li>
-          </ul>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Will banks provide loans for 3D-printed houses?</button>
-        <div class="faq-a"><div class="faq-a-inner">As 3D-printed housing gains wider acceptance, financial institutions are expected to introduce loan options.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Are government subsidies available for 3D-printed homes?</button>
-        <div class="faq-a"><div class="faq-a-inner">Currently, there are no exclusive subsidies, but the government is exploring 3D printing for affordable housing:
-          <ul>
-            <li><strong>Pilot projects (2021)</strong> — the Ministry of Housing &amp; Urban Affairs partnered with Tvasta to 3D print 100 houses as a test project.</li>
-            <li><strong>Startup support</strong> — Tvasta was incubated under a government program promoting innovative construction technologies.</li>
-          </ul>
-          As the technology matures, structured financial support may become available.
-        </div></div>
-      </div>
-    </div>
-
-    <div class="faq-group">
-      <span class="kicker reveal">04 — Customization</span>
-      <div style="height:26px"></div>
-      <div class="faq-item">
-        <button class="faq-q">Can I customize my 3D-printed home?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes! Layouts, interiors, finishes, and even smart-home features can be tailored to your needs.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Can BCON build multi-story houses?</button>
-        <div class="faq-a"><div class="faq-a-inner">Currently, we specialize in single-story homes but are developing multi-story 3D printing technology.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">What kind of interiors and finishes are available?</button>
-        <div class="faq-a"><div class="faq-a-inner">You can choose tiles, paints, fixtures, and smart-home options — just like a traditional home.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Can solar panels and green technology be added?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes! Our homes support solar panels, rainwater harvesting, and energy-efficient systems.</div></div>
-      </div>
-    </div>
-
-    <div class="faq-group">
-      <span class="kicker reveal">05 — Sustainability</span>
-      <div style="height:26px"></div>
-      <div class="faq-item">
-        <button class="faq-q">What materials are used for 3D-printed houses?</button>
-        <div class="faq-a"><div class="faq-a-inner">We use a custom concrete mix that is durable, sustainable, and optimized for 3D printing.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">How does 3D printing reduce construction waste?</button>
-        <div class="faq-a"><div class="faq-a-inner">By using only the required materials, 3D printing reduces construction waste by up to 80% compared to traditional methods.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Does 3D-printed construction reduce pollution?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes! With no dust, minimal waste, and fewer material transport needs, the carbon footprint is significantly lower than conventional building methods.</div></div>
-      </div>
-    </div>
-
-    <div class="faq-group">
-      <span class="kicker reveal">06 — Getting Started</span>
-      <div style="height:26px"></div>
-      <div class="faq-item">
-        <button class="faq-q">What is the process of getting a BCON home?</button>
-        <div class="faq-a"><div class="faq-a-inner">
-          <ul>
-            <li>Contact BCON via our website.</li>
-            <li>Check location feasibility for 3D-printed construction.</li>
-            <li>Discuss customization and finalize a design.</li>
-            <li>Start construction — it takes weeks, not months or years!</li>
-          </ul>
-        </div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Can BCON build homes in rural areas?</button>
-        <div class="faq-a"><div class="faq-a-inner">Yes! Our mobile printing technology allows us to construct homes in villages, remote locations, and urban cities alike.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Do 3D-printed houses require special government approvals?</button>
-        <div class="faq-a"><div class="faq-a-inner">Currently, approvals are granted on a case-by-case basis due to the newness of 3D printing in India. Successful pilot projects, such as L&amp;T's 3D-printed post office in Bengaluru, indicate growing government support. As the regulatory framework evolves, approvals for 3D-printed homes are expected to become more streamlined.</div></div>
-      </div>
-      <div class="faq-item">
-        <button class="faq-q">Will 3D printing replace traditional construction?</button>
-        <div class="faq-a"><div class="faq-a-inner">Not completely, but it will be a game-changer for fast, affordable, and sustainable housing — helping India achieve its 2047 Sustainable Infrastructure Goals.</div></div>
-      </div>
-    </div>
-
-    <div class="reveal" style="margin-top:clamp(40px,6vw,70px)">
-      <span class="kicker">At A Glance</span>
-      <h2 class="display-md" style="margin:18px 0 28px">Traditional construction vs 3D printing</h2>
-      <div style="overflow-x:auto">
-        <table class="data-table">
-          <thead>
-            <tr><th>Feature</th><th>Traditional Homes</th><th>3D-Printed Homes (BCON)</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Build Time</td><td>6–12 months</td><td class="win">3–4 months (including foundation)</td></tr>
-            <tr><td>Cost</td><td>Expensive</td><td class="win">Comparable for now</td></tr>
-            <tr><td>Labor</td><td>High workforce</td><td class="win">75% less than traditional construction</td></tr>
-            <tr><td>Material Waste</td><td>High</td><td class="win">Low</td></tr>
-            <tr><td>Durability</td><td>Standard</td><td class="win">High</td></tr>
-            <tr><td>Customization</td><td>Limited</td><td class="win">Unlimited</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="cta-band">
-  <span class="kicker" style="justify-content:center">Still Curious?</span>
-  <h2 class="display-lg reveal">Ask us anything</h2>
-  <p class="lede reveal" data-delay="1">Our team is happy to walk you through feasibility, design, and costs for your site.</p>
-  <a class="btn reveal" data-delay="2" href="contact.html"><span>Get In Touch</span></a>
-</section>
-
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div>
-      <a class="logo" href="index.html"><img src="assets/bcon-logo.png" alt="BCON"></a>
-      <p class="muted" style="font-size:0.9rem; max-width:32ch">Building The Future — India's first architect-led 3D printing construction company.</p>
-      <div class="footer-badges">
-        <img src="assets/make-in-india.png" alt="Make in India">
-        <img src="assets/startup-india.png" alt="Startup India">
-        <img src="assets/flag-india.svg" alt="Flag of India" style="background:none; padding:0; height:24px">
-      </div>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="tech.html">Our Tech</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="origin.html">The Origin Story</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Connect</h4>
-      <ul>
-        <li><a href="faqs.html">FAQs</a></li>
-        <li><a href="contact.html">Engage With Us</a></li>
-        <li><a href="contact.html#form">Get a Quote</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Headquarters</h4>
-      <address>
-        5th Floor, Shagun Square,<br>
-        Ajramar Chowk, Surat,<br>
-        Gujarat, IN-395009<br><br>
-        <a href="mailto:info@bcon.co.in">info@bcon.co.in</a><br>
-        <a href="tel:+919723089900">+91 97230 89900</a>
-      </address>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2025 BCON · Bharatcon Innovation Pvt. Ltd. · All Rights Reserved</span>
-    <span>Designed for India 2047 · Printed layer by layer</span>
-  </div>
-</footer>
-
-<script src="js/main.js?v=20260612c"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>

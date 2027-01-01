@@ -1,0 +1,37 @@
+@font-face { font-family: "Space Grotesk"; font-weight: 600; font-display: swap; src: url("../assets/fonts/space-grotesk-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url("../assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400; font-display: swap; src: url("../assets/fonts/plus-jakarta-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 400; font-display: swap; src: url("../assets/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Mono"; font-weight: 500; font-display: swap; src: url("../assets/fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2"); }
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  [hidden] { display: none !important; }
+  section[id], #faqs { scroll-margin-top: 5rem; }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
+}
+
+@layer components {
+  .wrap { @apply max-w-7xl mx-auto px-5 md:px-12; }
+  .band { @apply py-12 md:py-28 border-b border-hairline; }
+  .eyebrow { @apply font-mono text-xs uppercase tracking-widest text-ink-muted; }
+  .h2 { @apply text-balance font-display font-bold text-3xl md:text-5xl tracking-tight; }
+  .h3 { @apply font-display font-semibold text-xl text-ink; }
+  .copy { @apply font-body text-base text-ink-muted leading-relaxed text-pretty; }
+  .copy-sm { @apply font-body text-sm text-ink-muted leading-relaxed text-pretty; }
+  .btn { @apply inline-block px-6 py-3.5 bg-ink text-paper font-mono text-xs uppercase tracking-widest text-center hover:opacity-85 transition-opacity; }
+  .btn-invert { @apply inline-block px-6 py-3.5 bg-paper text-ink font-mono text-xs uppercase tracking-widest text-center hover:opacity-85 transition-opacity; }
+  .link { @apply inline-block py-1 font-mono text-xs uppercase tracking-widest text-ink border-b border-ink hover:text-ink-muted hover:border-ink-muted transition-colors; }
+  .field { @apply w-full bg-paper border border-hairline px-4 py-3 font-mono text-base md:text-sm text-ink placeholder:text-ink-muted focus:border-ink focus:ring-0; }
+  .drawing { @apply w-full h-auto border border-hairline bg-paper text-ink; }
+
+  .faq summary { @apply py-4 flex items-center justify-between gap-6 font-display font-semibold text-base text-ink cursor-pointer list-none; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; @apply font-mono text-xl leading-none shrink-0; }
+  .faq[open] summary::after { content: "\2212"; }
+  .nav a[aria-current="page"] { @apply text-ink underline underline-offset-8; }
+}

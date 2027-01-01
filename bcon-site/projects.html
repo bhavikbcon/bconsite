@@ -1,177 +1,189 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Projects — BCON</title>
-<meta name="description" content="Project Sambhav — BCON's first step towards revolutionizing housing in India with 3D-printed construction. Plus the upcoming BCON Centre R&D hub.">
-<link rel="icon" href="assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Hanken+Grotesk:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;500&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=20260612c">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Project Sambhav and BCON Centre</title>
+  <meta name="description" content="Project Sambhav is BCON’s flagship 3D-printed housing initiative for India. Also: BCON Centre, a planned R&amp;D hub in Surat.">
+  <meta property="og:title" content="Projects — Project Sambhav and BCON Centre">
+  <meta property="og:description" content="Project Sambhav is BCON’s flagship 3D-printed housing initiative for India. Also: BCON Centre, a planned R&amp;D hub in Surat.">
+  <meta property="og:image" content="https://bcon.co.in/assets/img/hero-printed-layers.jpg">
+  <link rel="canonical" href="https://bcon.co.in/projects">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg-paper text-ink font-body antialiased selection:bg-ink selection:text-paper">
+  <a href="#top" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-paper focus:p-4">Skip to content</a>
+  <div class="min-h-screen flex flex-col">
+    <header class="sticky top-0 z-40 bg-paper border-b border-hairline">
+      <div class="wrap h-20 flex items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-3" aria-label="BCON home">
+          <svg width="108" height="26" viewBox="50 22 152 36" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M54.5 27.5 V51.5 M54.5 27.5 H63.5 A6 6 0 0 1 63.5 39.5 H54.5 M54.5 39.5 H64.5 A6 6 0 0 1 64.5 51.5 H54.5"/><path d="M110 31 A12 12 0 1 0 110 48"/><circle cx="141.5" cy="39.5" r="12.5"/><path d="M173 51.5 V27.5 L194 51.5 V27.5"/></svg>
+          <span class="hidden sm:inline lg:hidden xl:inline eyebrow">Building The Future</span>
+          <span class="hidden min-[380px]:inline sm:hidden eyebrow" aria-hidden="true">2047</span>
+        </a>
+        <nav aria-label="Primary" class="nav hidden lg:flex items-center gap-7 xl:gap-8 eyebrow">
+          <a href="about.html" class="hover:text-ink transition-colors">About</a>
+          <a href="tech.html" class="hover:text-ink transition-colors">Technology</a>
+          <a href="projects.html" aria-current="page" class="hover:text-ink transition-colors">Projects</a>
+          <a href="origin.html" class="hover:text-ink transition-colors">Origin</a>
+          <a href="faqs.html" class="hover:text-ink transition-colors">FAQs</a>
+          <a href="contact.html" class="hover:text-ink transition-colors">Contact</a>
+        </nav>
+        <div class="flex items-center gap-2">
+          <a href="contact.html#form" class="btn px-4 sm:px-5 lg:py-2.5">Engage</a>
+          <button type="button" id="menu-toggle" aria-label="Menu" aria-controls="mobile-nav" aria-expanded="false" class="lg:hidden w-11 h-11 border border-hairline flex items-center justify-center text-ink">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+          </button>
+        </div>
+      </div>
+      <nav id="mobile-nav" aria-label="Mobile" hidden class="nav lg:hidden bg-paper border-t border-hairline px-5 py-2 flex flex-col divide-y divide-hairline font-mono text-xs uppercase tracking-widest text-ink">
+          <a href="about.html" class="py-3.5 block">About</a>
+          <a href="tech.html" class="py-3.5 block">Technology</a>
+          <a href="projects.html" aria-current="page" class="py-3.5 block">Projects</a>
+          <a href="origin.html" class="py-3.5 block">Origin</a>
+          <a href="faqs.html" class="py-3.5 block">FAQs</a>
+          <a href="contact.html" class="py-3.5 block">Contact</a>
+      </nav>
+    </header>
 
-<header class="site-header">
-  <a class="logo" href="index.html"><img src="assets/bcon-logo.png" alt="BCON — Building The Future"></a>
-  <nav>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="tech.html">Our Tech</a></li>
-      <li><a href="projects.html">Projects</a></li>
-      <li><a href="origin.html">Origin Story</a></li>
-      <li><a href="faqs.html">FAQs</a></li>
-      <li><a class="btn btn--sm" href="contact.html"><span>Engage With Us</span></a></li>
-    </ul>
-  </nav>
-  <button class="nav-toggle" aria-label="Toggle menu">MENU</button>
-</header>
+    <main id="top" class="flex-1">
 
-<section class="page-hero layers">
-  <div class="container">
-    <span class="crumb"><a href="index.html">Home</a> / Our Projects</span>
-    <span class="kicker">Our Projects</span>
-    <h1 class="display-xl" style="margin-top:20px">Laying the foundation for how communities are built</h1>
-    <p class="lede">We are redefining how India builds — faster, smarter, and more sustainably. From housing to future advancements in infrastructure and urban development, we are laying the foundation for scalable, technology-driven architectural solutions that transform communities.</p>
+      <section class="bg-paper py-12 md:py-28 border-b border-hairline">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <span class="eyebrow">Our projects</span>
+            <h1 class="font-display font-bold text-3xl sm:text-5xl md:text-6xl tracking-tight leading-none text-balance">Laying the foundation for how communities are built</h1>
+          </div>
+          <p class="lg:col-span-4 copy">We are redefining how India builds. From housing to future infrastructure and urban development, we are laying the foundation for scalable, technology-driven architecture.</p>
+        </div>
+      </section>
+      <section class="bg-paper-alt band">
+        <div class="wrap flex flex-col gap-10 md:gap-14">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-end">
+            <div class="lg:col-span-7 flex flex-col gap-3">
+              <span class="eyebrow">Flagship initiative</span>
+              <h2 class="h2">Project Sambhav</h2>
+            </div>
+            <p class="lg:col-span-5 copy">BCON's first step towards revolutionizing housing in India with 3D-printed construction: homes built faster, more sustainably, and with adaptive design that responds to the environment.</p>
+          </div>
+          <figure class="border border-hairline bg-paper">
+            <img src="assets/img/sambhav-concept.jpg" width="1255" height="630" alt="Concept visualisation of a robotic arm 3D printing a curved concrete home" class="w-full h-56 md:h-[520px] object-cover">
+            <figcaption class="border-t border-hairline px-4 py-2 eyebrow">Concept visualisation</figcaption>
+          </figure>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-hairline border border-hairline">
+            <article class="bg-paper p-6 md:p-8 flex flex-col gap-3">
+              <span class="eyebrow">S.01</span>
+              <h3 class="h3">A First-of-Its-Kind Mission</h3>
+              <p class="copy-sm">Laying the groundwork for contextual, 3D-printed housing in India.</p>
+            </article>
+            <article class="bg-paper p-6 md:p-8 flex flex-col gap-3">
+              <span class="eyebrow">S.02</span>
+              <h3 class="h3">Faster, Leaner Construction</h3>
+              <p class="copy-sm">Reduces build time by half and material waste by up to 80%.</p>
+            </article>
+            <article class="bg-paper p-6 md:p-8 flex flex-col gap-3">
+              <span class="eyebrow">S.03</span>
+              <h3 class="h3">Sustainable Materials</h3>
+              <p class="copy-sm">Uses eco-friendly materials and minimizes construction waste.</p>
+            </article>
+            <article class="bg-paper p-6 md:p-8 flex flex-col gap-3">
+              <span class="eyebrow">S.04</span>
+              <h3 class="h3">Performance-Driven Design</h3>
+              <p class="copy-sm">Structures are optimized for climate, ensuring natural cooling and energy efficiency.</p>
+            </article>
+            <article class="bg-paper p-6 md:p-8 flex flex-col gap-3">
+              <span class="eyebrow">S.05</span>
+              <h3 class="h3">Versatile Applications</h3>
+              <p class="copy-sm">Supports urban expansion, luxurious dwellings, affordable housing, and government initiatives like PMAY-G.</p>
+            </article>
+            <article class="bg-paper p-6 md:p-8 flex flex-col gap-3">
+              <span class="eyebrow">S.06</span>
+              <h3 class="h3">Hybrid Construction</h3>
+              <p class="copy-sm">Merges 3D printing precision with traditional methods for durability and resilience.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-paper band">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <span class="eyebrow">Design studies</span>
+            <h2 class="h2">Sambhav concepts</h2>
+          </div>
+          <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <figure class="border border-hairline">
+              <div class="p-8 flex justify-center"><img src="assets/img/render-1.png" width="340" height="340" loading="lazy" alt="Illustration for concept 01, Organic Shell" class="w-full max-w-[260px] h-auto grayscale"></div>
+              <figcaption class="border-t border-hairline px-4 py-3 eyebrow">Concept 01 // <span class="text-ink">Organic Shell</span></figcaption>
+            </figure>
+            <figure class="border border-hairline">
+              <div class="p-8 flex justify-center"><img src="assets/img/render-2.png" width="340" height="340" loading="lazy" alt="Illustration for concept 02, Climate-Adaptive Dwelling" class="w-full max-w-[260px] h-auto grayscale"></div>
+              <figcaption class="border-t border-hairline px-4 py-3 eyebrow">Concept 02 // <span class="text-ink">Climate-Adaptive Dwelling</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-paper-alt band">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <span class="eyebrow">Research &amp; development hub</span>
+            <h2 class="h2">BCON Centre</h2>
+          </div>
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <p class="font-display font-semibold text-xl md:text-2xl leading-snug text-pretty">A dedicated research and development hub to push the boundaries of 3D printing in construction, foster innovation, and set new industry standards.</p>
+            <p class="pt-6 border-t border-hairline font-mono text-xs uppercase tracking-wider">Status: in planning · Surat, Gujarat</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-ink text-paper py-12 md:py-28">
+        <div class="wrap grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+          <div class="lg:col-span-8 flex flex-col gap-4">
+            <span class="font-mono text-xs uppercase tracking-widest text-paper/70">Join us</span>
+            <h2 class="h2">Let’s build something together</h2>
+            <p class="font-body text-base text-paper/80 leading-relaxed max-w-2xl text-pretty">Collaborate, invest, or explore Project Sambhav. Our 3D-printed homes are designed to suit local climates, terrains, and architectural preferences, ensuring longevity, functionality, and a true sense of belonging.</p>
+          </div>
+          <div class="lg:col-span-4 lg:text-right"><a href="contact.html" class="btn-invert">Connect with us</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-paper border-t border-hairline">
+      <div class="wrap py-12 grid grid-cols-2 lg:grid-cols-12 gap-10">
+        <div class="col-span-2 lg:col-span-5 flex flex-col gap-4">
+          <svg width="108" height="26" viewBox="50 22 152 36" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M54.5 27.5 V51.5 M54.5 27.5 H63.5 A6 6 0 0 1 63.5 39.5 H54.5 M54.5 39.5 H64.5 A6 6 0 0 1 64.5 51.5 H54.5"/><path d="M110 31 A12 12 0 1 0 110 48"/><circle cx="141.5" cy="39.5" r="12.5"/><path d="M173 51.5 V27.5 L194 51.5 V27.5"/></svg>
+          <p class="copy-sm max-w-xs">India's first architect-led 3D printing construction company.</p>
+          <p class="eyebrow">Startup India · Made in India</p>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <h2 class="eyebrow">Explore</h2>
+          <a class="copy-sm hover:text-ink" href="about.html">About</a>
+          <a class="copy-sm hover:text-ink" href="tech.html">Technology</a>
+          <a class="copy-sm hover:text-ink" href="projects.html">Projects</a>
+          <a class="copy-sm hover:text-ink" href="origin.html">Origin Story</a>
+        </div>
+        <div class="lg:col-span-2 flex flex-col gap-3">
+          <h2 class="eyebrow">Connect</h2>
+          <a class="copy-sm hover:text-ink" href="faqs.html">FAQs</a>
+          <a class="copy-sm hover:text-ink" href="contact.html">Engage With Us</a>
+          <a class="copy-sm hover:text-ink" href="contact.html#form">Get a Quote</a>
+        </div>
+        <address class="col-span-2 lg:col-span-3 not-italic flex flex-col gap-3">
+          <h2 class="eyebrow">Headquarters</h2>
+          <p class="copy-sm">5th Floor, Shagun Square,<br>Ajramar Chowk, Surat,<br>Gujarat, IN-395009</p>
+          <p class="copy-sm"><a class="hover:text-ink" href="mailto:info@bcon.co.in">info@bcon.co.in</a><br><a class="hover:text-ink" href="tel:+919723089900">+91 97230 89900</a></p>
+        </address>
+      </div>
+      <div class="border-t border-hairline">
+        <div class="wrap py-6 flex flex-col sm:flex-row justify-between gap-2 font-mono text-xs text-ink-muted uppercase">
+          <span>© 2027 Bharatcon Innovation Pvt. Ltd. All rights reserved.</span>
+          <span class="text-ink font-medium">Building The Future</span>
+        </div>
+      </div>
+    </footer>
   </div>
-</section>
-
-<div class="layer-divider" data-label="FLAGSHIP — PROJECT SAMBHAV"></div>
-
-<section style="padding-top:clamp(48px, 6vw, 80px)">
-  <div class="container">
-    <div class="split" style="align-items:start; margin-bottom:clamp(40px,6vw,70px)">
-      <div class="reveal">
-        <span class="kicker">Flagship Initiative</span>
-        <h2 class="display-lg" style="margin:18px 0 10px">Project <span class="ember">Sambhav</span></h2>
-        <p class="mono-tag" style="letter-spacing:0.3em">TRANSFORMING COMMUNITIES THROUGH SCALABLE SOLUTIONS</p>
-      </div>
-      <p class="lede reveal" data-delay="2">Project Sambhav marks BCON's first step towards revolutionizing housing in India with 3D-printed construction. This pioneering initiative sets the foundation for a future where homes are built faster, more sustainably, and with adaptive design that responds to the environment.</p>
-    </div>
-
-    <figure class="feature-img reveal">
-      <img src="assets/sambhav-hero.png" alt="Project Sambhav — 3D-printed home concept render">
-    </figure>
-
-    <div class="card-grid" style="margin-top:clamp(40px,5vw,64px); grid-template-columns:repeat(3,1fr)">
-      <div class="card reveal">
-        <img class="card-icon" src="assets/icon-mission.png" alt="">
-        <span class="idx">S.01</span>
-        <h3>A First-of-Its-Kind Mission</h3>
-        <p>Laying the groundwork for contextual, 3D-printed housing in India.</p>
-      </div>
-      <div class="card reveal" data-delay="1">
-        <img class="card-icon" src="assets/icon-fast.png" alt="">
-        <span class="idx">S.02</span>
-        <h3>Faster, Cost-Effective Construction</h3>
-        <p>Reduces build time by half and cuts costs by nearly 50%.</p>
-      </div>
-      <div class="card reveal" data-delay="2">
-        <img class="card-icon" src="assets/icon-sustainable.png" alt="">
-        <span class="idx">S.03</span>
-        <h3>Sustainable &amp; Waste-Reducing</h3>
-        <p>Uses eco-friendly materials and minimizes construction waste.</p>
-      </div>
-      <div class="card reveal">
-        <img class="card-icon" src="assets/icon-performance.png" alt="">
-        <span class="idx">S.04</span>
-        <h3>Performance-Driven Design</h3>
-        <p>Structures are optimized for climate, ensuring natural cooling and energy efficiency.</p>
-      </div>
-      <div class="card reveal" data-delay="1">
-        <img class="card-icon" src="assets/icon-versatile.png" alt="">
-        <span class="idx">S.05</span>
-        <h3>Versatile Applications</h3>
-        <p>Supports urban expansion, luxurious dwellings, affordable housing, and government initiatives like PMAY-G.</p>
-      </div>
-      <div class="card reveal" data-delay="2">
-        <img class="card-icon" src="assets/icon-hybrid.png" alt="">
-        <span class="idx">S.06</span>
-        <h3>Hybrid Construction Approach</h3>
-        <p>Merges 3D printing precision with traditional methods for durability and resilience.</p>
-      </div>
-    </div>
-
-    <div class="render-pair" style="margin-top:clamp(40px,5vw,64px)">
-      <figure class="reveal">
-        <img src="assets/render-1.png" alt="Sambhav concept render — flowing organic form">
-        <figcaption>SAMBHAV · CONCEPT 01 — ORGANIC SHELL</figcaption>
-      </figure>
-      <figure class="reveal" data-delay="2">
-        <img src="assets/render-2.png" alt="Sambhav concept render — climate-adaptive dwelling">
-        <figcaption>SAMBHAV · CONCEPT 02 — CLIMATE-ADAPTIVE DWELLING</figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
-<div class="layer-divider" data-label="NEXT — BCON CENTRE"></div>
-
-<section class="layers">
-  <div class="container">
-    <div class="coming-soon reveal">
-      <span class="kicker">Research &amp; Development Hub</span>
-      <h2 class="display-lg">BCON Centre</h2>
-      <p class="lede">A dedicated research and development hub pushing the boundaries of 3D printing in construction, fostering innovation, and setting new industry standards.</p>
-      <span class="mono-tag">STATUS: IN PLANNING · SURAT, GUJARAT</span>
-    </div>
-  </div>
-</section>
-
-<section class="cta-band" id="connect">
-  <span class="kicker" style="justify-content:center">Join Us</span>
-  <h2 class="display-lg reveal">Shaping the future of construction</h2>
-  <p class="lede reveal" data-delay="1">Be part of a revolution in sustainable, high-speed, and cost-effective building. Whether you're looking to collaborate, invest, or explore the possibilities of Project Sambhav — let's build something groundbreaking together. With geographic and cultural adaptability, our 3D-printed homes are designed to suit local climates, terrains, and architectural preferences, ensuring longevity, functionality, and a true sense of belonging.</p>
-  <a class="btn reveal" data-delay="2" href="contact.html"><span>Connect With Us</span></a>
-</section>
-
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div>
-      <a class="logo" href="index.html"><img src="assets/bcon-logo.png" alt="BCON"></a>
-      <p class="muted" style="font-size:0.9rem; max-width:32ch">Building The Future — India's first architect-led 3D printing construction company.</p>
-      <div class="footer-badges">
-        <img src="assets/make-in-india.png" alt="Make in India">
-        <img src="assets/startup-india.png" alt="Startup India">
-        <img src="assets/flag-india.svg" alt="Flag of India" style="background:none; padding:0; height:24px">
-      </div>
-    </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="tech.html">Our Tech</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="origin.html">The Origin Story</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Connect</h4>
-      <ul>
-        <li><a href="faqs.html">FAQs</a></li>
-        <li><a href="contact.html">Engage With Us</a></li>
-        <li><a href="contact.html#form">Get a Quote</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Headquarters</h4>
-      <address>
-        5th Floor, Shagun Square,<br>
-        Ajramar Chowk, Surat,<br>
-        Gujarat, IN-395009<br><br>
-        <a href="mailto:info@bcon.co.in">info@bcon.co.in</a><br>
-        <a href="tel:+919723089900">+91 97230 89900</a>
-      </address>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2025 BCON · Bharatcon Innovation Pvt. Ltd. · All Rights Reserved</span>
-    <span>Designed for India 2047 · Printed layer by layer</span>
-  </div>
-</footer>
-
-<script src="js/main.js?v=20260612c"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
